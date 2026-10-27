@@ -27,6 +27,9 @@ binds {
   XF86AudioPrev    allow-when-locked=true { spawn-sh "playerctl previous"; }
   XF86AudioNext    allow-when-locked=true { spawn-sh "playerctl next"; }
 
+  Shift+XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "playerctl --player=spotify volume 0.01%+"; }
+  Shift+XF86AudioLowerVolume allow-when-locked=true { spawn-sh "playerctl --player=spotify volume 0.01%-"; }
+
   XF86MonBrightnessUp allow-when-locked=true { spawn "bright.sh" "up"; }
   XF86MonBrightnessDown allow-when-locked=true { spawn "bright.sh" "down"; }
 

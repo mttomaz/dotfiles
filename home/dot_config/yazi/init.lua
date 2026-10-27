@@ -24,8 +24,7 @@ end, 500, Header.LEFT)
 -- Plugins
 --- Full Border
 require("full-border"):setup({
-	-- Available values: ui.Border.PLAIN, ui.Border.ROUNDED
-	type = ui.Border.PLAIN,
+	set = "rounded",
 })
 
 --- Git
