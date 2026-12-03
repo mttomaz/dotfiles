@@ -27,7 +27,7 @@ info_msg "Regenerating font cache ..."
 fc-cache -frv
 
 info_msg "Linking files ..."
-sudo ln ~/.config/keyd/keyd.conf /etc/keyd/default.conf
+[ -e /etc/keyd/default.conf ] || sudo ln ~/.config/keyd/keyd.conf /etc/keyd/default.conf
 
 # Setting themes using gsettings
 info_msg "Setting themes using gsettings ..."
